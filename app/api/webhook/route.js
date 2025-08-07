@@ -24,7 +24,7 @@ const MAPA_ESTADOS = {
 };
 
 // === Carregar e processar CSV uma vez ===
-const filePath = path.join(process.cwd(), 'REPRESENTANTE_TODOS.csv');
+const filePath = path.join(process.cwd(), 'public', 'REPRESENTANTE_TODOS.csv');
 const fileContent = fs.readFileSync(filePath, 'utf-8');
 const registros = parse(fileContent, {
   columns: true,
